@@ -1,5 +1,6 @@
 from textnode import TextNode
 
+
 def main():
     text_node = TextNode("Hello", "World")
     print(text_node)
