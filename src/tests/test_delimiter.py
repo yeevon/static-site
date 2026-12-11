@@ -1,6 +1,6 @@
 import unittest
 
-from helper.split_nodes import split_nodes_delimiter
+from helper.nodes import split_nodes_delimiter
 from nodes.textnode import TextNode, TextType
 
 

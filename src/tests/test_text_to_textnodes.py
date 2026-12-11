@@ -1,6 +1,6 @@
 import unittest
 
-from helper.split_nodes import text_to_textnodes
+from helper.nodes import text_to_textnodes
 from nodes.textnode import TextNode, TextType
 
 

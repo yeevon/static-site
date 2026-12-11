@@ -1,5 +1,5 @@
 from nodes.textnode import TextNode, TextType
-from helper.split_nodes import text_to_textnodes
+from helper.nodes import text_to_textnodes
 import unittest
 
 def main():

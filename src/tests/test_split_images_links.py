@@ -1,6 +1,6 @@
 import unittest
 
-from helper.split_nodes import split_nodes_image, split_nodes_link
+from helper.nodes import split_nodes_image, split_nodes_link
 from nodes.textnode import TextNode, TextType
 
 
