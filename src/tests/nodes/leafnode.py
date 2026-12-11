@@ -1,4 +1,4 @@
-from htmlnode import HTMLNode
+from tests.nodes.htmlnode import HTMLNode
 
 
 class LeafNode(HTMLNode):

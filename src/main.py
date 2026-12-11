@@ -1,4 +1,4 @@
-from textnode import TextNode
+from tests.nodes.textnode import TextNode
 
 
 def main():
