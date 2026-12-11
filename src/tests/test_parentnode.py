@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import MagicMock
 
-from tests.nodes.parentnode import ParentNode
+from nodes.parentnode import ParentNode
 
 
 def stub(html):

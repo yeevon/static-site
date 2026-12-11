@@ -1,7 +1,7 @@
 import unittest
 
-from delimiter import split_nodes_delimiter
-from tests.nodes.textnode import TextNode, TextType
+from helper.delimiter import split_nodes_delimiter
+from nodes.textnode import TextNode, TextType
 
 
 class TestSplitNodesDelimiter(unittest.TestCase):

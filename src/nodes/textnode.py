@@ -1,6 +1,6 @@
 from enum import Enum
 
-from tests.nodes.leafnode import LeafNode
+from nodes.leafnode import LeafNode
 
 
 class TextType(Enum):

@@ -1,6 +1,6 @@
 import unittest
 
-from tests.nodes.textnode import TextNode, TextType, text_node_to_html_node
+from nodes.textnode import TextNode, TextType, text_node_to_html_node
 
 
 class TestTextNode(unittest.TestCase):
