@@ -1,6 +1,6 @@
 import unittest
 
-from helper.nodes import split_nodes_delimiter
+from markdown_parser.inline import split_nodes_delimiter
 from nodes.textnode import TextNode, TextType
 
 

@@ -1,17 +1,16 @@
 from enum import Enum
 
-from nodes.leafnode import LeafNode
-
 
 class TextType(Enum):
     """The kinds of inline text a TextNode can hold."""
 
-    TEXT = None
-    ITALIC = "i"
-    BOLD = "b"
+    TEXT = "text"
+    ITALIC = "italic"
+    BOLD = "bold"
     CODE = "code"
-    LINK = "a"
-    IMAGE = "img"
+    LINK = "link"
+    IMAGE = "image"
+
 
 class TextNode:
     """A piece of inline text together with its type and an optional URL.
@@ -22,7 +21,7 @@ class TextNode:
         url: The target URL for links and images, or None.
     """
 
-    def __init__(self, text, text_type, url = None):
+    def __init__(self, text: str, text_type: TextType, url: str | None = None):
         """Create a node from its text, its TextType and an optional URL."""
         self.text = text
         self.text_type = text_type
@@ -37,25 +36,11 @@ class TextNode:
         if not isinstance(other, TextNode):
             return NotImplemented
         return (
-                self.text == other.text and
-                self.text_type == other.text_type and
-                self.url == other.url
+            self.text == other.text
+            and self.text_type == other.text_type
+            and self.url == other.url
         )
 
     def __repr__(self):
         """Return a string that shows the node's text, type and URL."""
         return f"TextNode({self.text}, {self.text_type}, {self.url})"
-
-def text_node_to_html_node(text_node: TextNode) -> LeafNode:
-    props = {}
-    if text_node.text_type == TextType.IMAGE:
-        props["src"] = text_node.url
-        props["alt"] = text_node.text
-        text = ""
-    else:
-        if text_node.text_type == TextType.LINK:
-            props["href"] = text_node.url
-        text = text_node.text
-    tag = text_node.text_type.value
-
-    return LeafNode(tag, text, props)

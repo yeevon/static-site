@@ -1,6 +1,6 @@
 import unittest
 
-from helper.nodes import text_to_textnodes
+from markdown_parser.inline import text_to_textnodes
 from nodes.textnode import TextNode, TextType
 
 

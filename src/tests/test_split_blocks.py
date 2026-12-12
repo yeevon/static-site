@@ -1,6 +1,6 @@
 import unittest
 
-from helper.blocks import markdown_to_blocks
+from markdown_parser.blocks import markdown_to_blocks
 
 
 class TestMarkdownToBlocks(unittest.TestCase):

@@ -1,6 +1,6 @@
 import unittest
 
-from helper.nodes import split_nodes_image, split_nodes_link
+from markdown_parser.inline import split_nodes_image, split_nodes_link
 from nodes.textnode import TextNode, TextType
 
 

@@ -20,17 +20,17 @@ def block_to_block_type(block: str) -> Block_Types:
         return Block_Types.CODE
     if all(line.startswith(">") for line in lines):
         return Block_Types.QUOTE
-    if all(line.startswith('- ') for line in lines):
+    if all(line.startswith("- ") for line in lines):
         return Block_Types.UNORDERED_LIST
-    if all(line.startswith(f'{i}. ') for i, line in enumerate(lines, start=1)):
+    if all(line.startswith(f"{i}. ") for i, line in enumerate(lines, start=1)):
         return Block_Types.ORDERED_LIST
     return Block_Types.PARAGRAPH
 
-def markdown_to_blocks(markdown: str):
+
+def markdown_to_blocks(markdown: str) -> list:
     blocks = []
     for line in markdown.split("\n\n"):
         line = line.strip()
         if line != "":
             blocks.append(line)
     return blocks
-

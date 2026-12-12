@@ -1,6 +1,6 @@
 import unittest
 
-from helper.extractors import extract_markdown_images, extract_markdown_links
+from markdown_parser.inline import extract_markdown_images, extract_markdown_links
 
 
 class TestExtractMarkdownImages(unittest.TestCase):

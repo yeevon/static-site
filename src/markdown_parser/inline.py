@@ -2,8 +2,15 @@ import re
 from collections import deque
 from functools import partial
 
-from helper.extractors import extract_markdown_images, extract_markdown_links
 from nodes.textnode import TextNode, TextType
+
+
+def extract_markdown_images(text):
+    return re.findall(r"!\[([^\[\]]*)\]\(([^\(\)]*)\)", text)
+
+
+def extract_markdown_links(text):
+    return re.findall(r"(?<!!)\[([^\[\]]*)\]\(([^\(\)]*)\)", text)
 
 
 def split_nodes_delimiter(
@@ -61,7 +68,8 @@ def split_nodes_link(old_nodes: list[TextNode]) -> list[TextNode]:
             node_list.append(TextNode(text_before_links[0], TextType.TEXT))
     return node_list
 
-def text_to_textnodes(text):
+
+def text_to_textnodes(text: str) -> list[TextNode]:
     splitters = [
         split_nodes_image,
         split_nodes_link,
@@ -74,5 +82,3 @@ def text_to_textnodes(text):
     for split in splitters:
         node_list = split(node_list)
     return node_list
-
-

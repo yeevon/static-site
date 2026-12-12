@@ -1,6 +1,6 @@
 import unittest
 
-from helper.blocks import Block_Types, block_to_block_type
+from markdown_parser.blocks import Block_Types, block_to_block_type
 
 
 class TestBlockToBlockType(unittest.TestCase):
