@@ -13,7 +13,6 @@ class Block_Types(Enum):
 
 def block_to_block_type(block: str) -> Block_Types:
     lines = block.split("\n")
-
     if re.match(r"^#{1,6} ", block):
         return Block_Types.HEADING
     if len(lines) > 1 and lines[0].startswith("```") and lines[-1].endswith("```"):
