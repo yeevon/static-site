@@ -80,7 +80,7 @@ def markdown_to_html_node(markdown) -> ParentNode:
             elif Block_Types.HEADING == tag_type:
                 match = re.match(r"^#+", block)
                 if match:
-                    tag_count = len(match.group(0))
+                    tag_count = len(match.group(0   ))
                 clean_block = block.lstrip('#').strip()
             else:
                 clean_block = block.replace('\n', ' ')

@@ -1,13 +1,8 @@
-from markdown_parser.to_html import markdown_to_html_node
+from deploy import deploy
 
 
 def main():
-    md = """
-    ```
-    some code
-    ```
-    """
-    print(markdown_to_html_node(md))
+    deploy()
 
 if __name__ == "__main__":
     main()
