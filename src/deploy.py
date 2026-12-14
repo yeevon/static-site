@@ -2,14 +2,11 @@ import os
 import shutil
 from pathlib import Path
 
-def deploy():
-    cwd = os.getcwd()
-    public = Path(f"{cwd}/public")
-    if public.is_dir():
-        del_dir(public)
-    public.mkdir()
-    src = Path(f"{cwd}/static")
-    copy_dir(src, public)
+def deploy(static_path: Path, docs_path: Path):
+    if docs_path.is_dir():
+        del_dir(docs_path)
+    docs_path.mkdir()
+    copy_dir(static_path, docs_path)
 
 
 def del_dir(dir: Path):

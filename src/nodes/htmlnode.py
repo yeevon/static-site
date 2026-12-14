@@ -22,7 +22,7 @@ class HTMLNode:
         if self.props is None or len(self.props) == 0:
             return ""
         for prop in self.props:
-            build_string += " " + (prop + "=" + self.props[prop])
+            build_string += " " + (prop + "=" + '\"' + self.props[prop] + '\"')
         return build_string
 
     def __repr__(self):
